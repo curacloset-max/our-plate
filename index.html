@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Our Plate</title>
+  <meta name="theme-color" content="#3f5f4f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Our Plate">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Our Plate</div>
+    <div id="people" class="people"></div>
+    <button id="syncBtn" class="sync" title="Sync now" aria-label="Sync now">⟳</button>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="tabs">
+    <button data-tab="today" class="on"><span>●</span>Today</button>
+    <button data-tab="week"><span>▦</span>Week</button>
+    <button data-tab="recipes"><span>☰</span>Recipes</button>
+    <button data-tab="progress"><span>↘</span>Progress</button>
+    <button data-tab="settings"><span>⚙</span>Settings</button>
+  </nav>
+
+  <dialog id="sheet"><div id="sheetBody"></div></dialog>
+  <div id="toast" class="toast"></div>
+
+  <script src="foods.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
